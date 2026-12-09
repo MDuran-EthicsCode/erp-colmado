@@ -1,0 +1,27 @@
+{
+  "name": "ERP Colmado",
+  "description": "",
+  "entity_name": "product",
+  "stack": {
+    "frontend": "react",
+    "backend": "fastapi",
+    "database": "postgresql"
+  },
+  "fields": [
+    {
+      "name": "product_name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "stock",
+      "type": "integer",
+      "required": true
+    },
+    {
+      "name": "price",
+      "type": "decimal",
+      "required": true
+    }
+  ]
+}
