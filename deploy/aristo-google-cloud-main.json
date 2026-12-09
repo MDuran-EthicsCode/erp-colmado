@@ -1,0 +1,14 @@
+{
+  "plan": {
+    "frontend": "vite",
+    "backend": "uvicorn",
+    "migration": "alembic",
+    "database": "POSTGRES_16",
+    "cpu": 1,
+    "memory": "512Mi",
+    "concurrency": 20,
+    "max_instances": 2
+  },
+  "binding": "7045d4cb896b4df28c687c3a4994a23f",
+  "release_request": "6717d64fca6749e5bf8d1d3b0c2699a5"
+}
